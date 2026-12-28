@@ -1,0 +1,616 @@
+[
+ {
+  "from": "10.1007/978-3-032-21053-1_1",
+  "text": "Akıncı, H., Özalp, A. Y., & Turgut, B. (2013). Agricultural land use suitability analysis using GIS and AHP technique. Computers and Electronics in Agriculture, 97, 71–82.",
+  "title": "Agricultural land use suitability analysis using GIS and AHP technique",
+  "author": "Akıncı",
+  "year": 2013,
+  "status": "found",
+  "notes": [],
+  "match": "Akıncı, Özalp (2013) Agricultural land use suitability analysis using GIS and AHP technique [Crossref]"
+ },
+ {
+  "from": "10.1007/978-3-032-21053-1_1",
+  "text": "Lowenberg-DeBoer, J., & Erickson, B. (2019). Setting the record straight on precision agriculture adoption. Agronomy Journal, 111(4), 1552–1569.",
+  "title": "Setting the record straight on precision agriculture adoption",
+  "author": "Lowenberg-DeBoer",
+  "year": 2019,
+  "status": "found",
+  "notes": [],
+  "match": "Lowenberg‐DeBoer, Erickson (2019) Setting the Record Straight on Precision Agriculture Adoption [Crossref]"
+ },
+ {
+  "from": "10.1007/978-3-032-21053-1_8",
+  "text": "Ajayi, O. C., Akinnifesi, F. K., Sileshi, G., & Kanjipite, W. (2009). Labour inputs and financial profitability of conventional and agroforestry-based soil fertility management practices in Zambia. Agrekon, 48(3), 276–292.",
+  "title": "Labour inputs and financial profitability of conventional and agroforestry-based soil fertility management practices in Zambia",
+  "author": "Ajayi",
+  "year": 2009,
+  "status": "found",
+  "notes": [],
+  "match": "Ajayi, Akinnifesi (2009) Labour inputs and financial profitability of conventional and agroforestry-based soil fertility management practices in Zambia [Crossref]"
+ },
+ {
+  "from": "10.1007/978-3-032-21053-1_8",
+  "text": "Luo, J., Li, Q., He, J., Yan, J., Zhang, S., Chang, X., & Wu, T. (2024). Local knowledge of homegarden plants in Miao ethnic communities in Laershan region, Xiangxi area, China. Journal of Ethnobiology and Ethnomedicine, 20(1), 37.",
+  "title": "Local knowledge of homegarden plants in Miao ethnic communities in Laershan region, Xiangxi area, China",
+  "author": "Luo",
+  "year": 2024,
+  "status": "found",
+  "notes": [],
+  "match": "Luo, Li (2024) Local knowledge of homegarden plants in Miao ethnic communities in Laershan region, Xiangxi area, China [Crossref]"
+ },
+ {
+  "from": "10.1007/978-3-031-84802-5_1",
+  "text": "Bacci, M., Ousman Baoua, Y., & Tarchiani, V. (2020). Agrometeorological forecast for smallholder farmers: A powerful tool for weather-informed crops management in the Sahel. Sustainability, 12(8), 3246. https://doi.org/10.3390/su12083246",
+  "title": "Agrometeorological forecast for smallholder farmers: A powerful tool for weather-informed crops management in the Sahel",
+  "author": "Bacci",
+  "year": 2020,
+  "status": "found",
+  "notes": [],
+  "match": "Bacci, Ousman Baoua (2020) Agrometeorological Forecast for Smallholder Farmers: A Powerful Tool for Weather-Informed Crops Management in the Sahel [Crossref]"
+ },
+ {
+  "from": "10.1007/978-3-031-84802-5_1",
+  "text": "Huang, Y., Ren, W., Grove, J. H., Poffenbarger, H., Jacobsen, K., Tao, B., Zhu, X., & McNear, D. (2020). Greenhouse gas emissions and crop yield in no-tillage systems: A meta-analysis. Agricultural and Forest Meteorology, 291, 108090. https://doi.org/10.1016/j.agrformet.2020.108090",
+  "title": "Greenhouse gas emissions and crop yield in no-tillage systems: A meta-analysis",
+  "author": "Huang",
+  "year": 2020,
+  "status": "different",
+  "notes": [
+   "The DOI belongs to another work: “Assessing synergistic effects of no-tillage and cover crops on soil carbon dynamics in a long-term maize cropping system under climate change”.",
+   "The year doesn’t fit: 2018, not 2020."
+  ],
+  "match": "Huang, Ren (2018) Greenhouse gas emissions and crop yield in no-tillage systems: A meta-analysis [Crossref]"
+ },
+ {
+  "from": "10.5772/intechopen.87098",
+  "text": "Prairie Climate Center. 2018. Climate Atlas of Canada. Winnipeg",
+  "title": "Prairie Climate Center",
+  "author": "Prairie",
+  "year": 2018,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.5772/intechopen.87098",
+  "text": "Burnett B. Climate change impacts on crop selection and rotation in 2050. Winnipeg: University of Manitoba. Available from: https://umanitoba.ca/faculties/afs/ncle/pdf/Ag2050_Essay_Burnett.pdf [Accessed: 9 November 2018]",
+  "title": "Climate change impacts on crop selection and rotation in 2050",
+  "author": "Burnett",
+  "year": 2018,
+  "status": "web",
+  "notes": [
+   "A web page. Open the link and see for yourself."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.1007/978-3-031-84166-8_5",
+  "text": "FAO 2021. Climate Resilient Practices: Typology and Guiding Material for Risk Screening. FAO, Rome",
+  "title": "FAO 2021",
+  "author": "FAO",
+  "year": 2021,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.1007/978-3-031-84166-8_5",
+  "text": "Muller, C., and Elliott, J. 2015. The Global Gridded Crop Model intercomparison: approaches, insights an caveats for modelling climate change impacts on agriculture at the global scale. In: Climate Change and Food Systems. Global assessments and implications for food security and trade (A. Elbehri, Ed.). FAO, Rome",
+  "author": "Muller",
+  "year": 2015,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.5772/intechopen.88057",
+  "text": "Bogas AJ, Brito J, Figueiredo JM. Mechanical characterization of concrete produced with recycled lightweight expanded clay aggregate concrete. Journal of Cleaner Production. 2015;89:187-195",
+  "title": "Mechanical characterization of concrete produced with recycled lightweight expanded clay aggregate concrete",
+  "author": "Bogas",
+  "year": 2015,
+  "status": "found",
+  "notes": [],
+  "match": "Bogas, de Brito (2015) Mechanical characterization of concrete produced with recycled lightweight expanded clay aggregate concrete [Crossref]"
+ },
+ {
+  "from": "10.5772/intechopen.88057",
+  "text": "EN 1992. Eurocode 2: Design of concrete structures—Part 1–1: General rules and rules for buildings. European Committee for Standardization CEN; 2004",
+  "title": "EN 1992",
+  "author": "EN",
+  "year": 2004,
+  "status": "different",
+  "notes": [
+   "Title found, but neither author nor year could be compared."
+  ],
+  "match": " () Eurocode 2: Design of concrete structures: General rules and rules for buildings [Crossref]"
+ },
+ {
+  "from": "10.1016/b978-0-08-102616-8.00008-3",
+  "text": "Caquot, A. (1937). Le rôle des matériaux inertes dans le béton (pp. 562–582). Mémoire de la Société des ingénieurs civils de France, Fasicule No 4.",
+  "title": "Le rôle des matériaux inertes dans le béton (pp. 562–582)",
+  "author": "Caquot",
+  "year": 1937,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.1016/b978-0-08-102616-8.00008-3",
+  "text": "Féret, R. (1892). Sur la compacité des mortiers hydrauliques. In: Annales des Ponts et Chaussées (Vol.4, 2ième semestre, pp. 5–161).",
+  "title": "Sur la compacité des mortiers hydrauliques",
+  "author": "Féret",
+  "year": 1892,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.1007/978-981-97-2998-2_387",
+  "text": "Jie L (2019) High-strength concrete as well as preparation method and application thereof",
+  "title": "High-strength concrete as well as preparation method and application thereof",
+  "author": "Jie",
+  "year": 2019,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.1007/978-981-97-2998-2_511",
+  "text": "Ayada M, Tariq Al-Shafi’i N (2022) Properties of normal strength concrete with treated crushed brick and recycled concrete as coarse. Aggregate J Eng Sustain Dev 26(2):30–39",
+  "title": "Properties of normal strength concrete with treated crushed brick and recycled concrete as coarse",
+  "author": "Ayada",
+  "year": 2022,
+  "status": "found",
+  "notes": [],
+  "match": "Ayada, Tariq Al-Shafi’i (2022) PROPERTIES OF NORMAL STRENGTH CONCRETE WITH TREATED CRUSHED BRICK AND RECYCLED CONCRETE AS COARSE AGGREGATE [Crossref]"
+ },
+ {
+  "from": "10.1007/978-981-97-2998-2_511",
+  "text": "Mohammed IH, Majid A, Javed S, Shamsi A (2022) A comparative investigation on normal and high strength concrete beams under torsion. Mater Sci Forum 1048:359–365",
+  "title": "A comparative investigation on normal and high strength concrete beams under torsion",
+  "author": "Mohammed",
+  "year": 2022,
+  "status": "found",
+  "notes": [],
+  "match": "Mohammed, Aamri (2022) A Comparative Investigation on Normal and High Strength Concrete Beams under Torsion [Crossref]"
+ },
+ {
+  "from": "10.5772/intechopen.90500",
+  "text": "Mehta PK, Monteiro PJM. Microstructure, Properties, and Materials. New York, London: The McGraw-Hill Companies, Inc.; 2006",
+  "title": "Microstructure, Properties, and Materials",
+  "author": "Mehta",
+  "year": 2006,
+  "status": "different",
+  "notes": [
+   "The year doesn’t fit: 2013, not 2006."
+  ],
+  "match": "Mehta (2013) Concrete Microstructure Properties And Materials [Open Library]"
+ },
+ {
+  "from": "10.5772/intechopen.90500",
+  "text": "Rogasik HC, Wendroth JW, Young O, Joschko IM, Ritz MK. Discrimination of soil phases by dual energy X-ray tomography. Soil Science Society of America Journal. 1999;63(4):741-751",
+  "title": "Discrimination of soil phases by dual energy X-ray tomography",
+  "author": "Rogasik",
+  "year": 1999,
+  "status": "found",
+  "notes": [],
+  "match": "Rogasik, Crawford (1999) Discrimination of Soil Phases by Dual Energy X‐ray Tomography [Crossref]"
+ },
+ {
+  "from": "10.1007/978-3-030-40850-3_1",
+  "text": "C.B. Gokulnath, S.P. Shantharajah, An Optimized Feature Selection Based on Genetic Approach and Support Vector Machine for Heart Disease (Springer Nature, Iran, 2018)",
+  "title": "An Optimized Feature Selection Based on Genetic Approach and Support Vector Machine for Heart Disease (Springer Nature, Iran, 2018)",
+  "author": "Gokulnath",
+  "year": 2018,
+  "status": "found",
+  "notes": [],
+  "match": "Gokulnath, Shantharajah (2019/2018) An optimized feature selection based on genetic approach and support vector machine for heart disease [Crossref]"
+ },
+ {
+  "from": "10.1007/978-3-030-40850-3_1",
+  "text": "I. Chlioui, A. Idri, I. Abnane, J.M.C. de Gea, J.L.F. Alemán, Breast Cancer Classification with Missing Data Imputation (Springer Nature, Switzerland, 2019)",
+  "title": "Breast Cancer Classification with Missing Data Imputation (Springer Nature, Switzerland, 2019)",
+  "author": "Chlioui",
+  "year": 2019,
+  "status": "found",
+  "notes": [],
+  "match": "Chlioui, Idri (2019) Breast Cancer Classification with Missing Data Imputation [Crossref]"
+ },
+ {
+  "from": "10.1007/978-3-030-40850-3_3",
+  "text": "M. Mozaffari-Kermani, S. Sur-Kolay, A. Raghunathan, N.K. Jha, Systematic poisoning attacks on and defenses for machine learning in healthcare. IEEE J. Biomed. Health Inform. 19(6), 1893–1905 (2014)",
+  "title": "Systematic poisoning attacks on and defenses for machine learning in healthcare",
+  "author": "Mozaffari-Kermani",
+  "year": 2014,
+  "status": "found",
+  "notes": [],
+  "match": "Mozaffari-Kermani, Sur-Kolay (2015) Systematic Poisoning Attacks on and Defenses for Machine Learning in Healthcare [Crossref]"
+ },
+ {
+  "from": "10.1007/978-3-030-40850-3_3",
+  "text": "J.T. Pollettini, S.R. Panico, J.C. Daneluzzi, R. Tinós, J.A. Baranauskas, A.A. Macedo, Using machine learning classifiers to assist healthcare-related decisions: classification of electronic patient records. J. Med. Syst. 36(6), 3861–3874 (2012)",
+  "title": "Using machine learning classifiers to assist healthcare-related decisions: classification of electronic patient records",
+  "author": "Pollettini",
+  "year": 2012,
+  "status": "found",
+  "notes": [],
+  "match": "Pollettini, Panico (2012) Using Machine Learning Classifiers to Assist Healthcare-Related Decisions: Classification of Electronic Patient Records [Crossref]"
+ },
+ {
+  "from": "10.2174/9789815305128124010014",
+  "text": "Char D.S.; Abràmoff M.D.; Feudtner C.; Identifying ethical considerations for machine learning healthcare applications. Am J Bioeth 2020,20(11),7-17",
+  "title": "Char D.S.; Abràmoff M.D.; Feudtner C.; Identifying ethical considerations for machine learning healthcare applications",
+  "author": "Char",
+  "year": 2020,
+  "status": "found",
+  "notes": [],
+  "match": "Char, Abràmoff (2020) Identifying Ethical Considerations for Machine Learning Healthcare Applications [Crossref]"
+ },
+ {
+  "from": "10.2174/9789815305128124010014",
+  "text": "Waring J.; Lindvall C.; Umeton R.; Automated machine learning: Review of the state-of-the-art and opportunities for healthcare. Artif Intell Med 2020,104,101822",
+  "title": "Waring J.; Lindvall C.; Umeton R.; Automated machine learning: Review of the state-of-the-art and opportunities for healthcare",
+  "author": "Waring",
+  "year": 2020,
+  "status": "found",
+  "notes": [],
+  "match": "Waring, Lindvall (2020) Automated machine learning: Review of the state-of-the-art and opportunities for healthcare [Crossref]"
+ },
+ {
+  "from": "10.1201/9781003185246-6",
+  "text": "M. J. Abinash and V. Vasudevan , “A study on wrapper-based feature selection algorithm for leukemia dataset.” In Intelligent Engineering Informatics. Springer, Singapore, 2018, pp. 311–321.",
+  "title": "A study on wrapper-based feature selection algorithm for leukemia dataset",
+  "author": "Abinash",
+  "year": 2018,
+  "status": "found",
+  "notes": [],
+  "match": "Abinash, Vasudevan (2018) A Study on Wrapper-Based Feature Selection Algorithm for Leukemia Dataset [Crossref]"
+ },
+ {
+  "from": "10.2174/9789815305128124010013",
+  "text": "Tyagi A.K.; Chahal P.; Artificial intelligence and machine learning algorithms. Research Anthology on Machine Learning Techniques, Methods, and Applications 2022,421-446",
+  "title": "Tyagi A.K.; Chahal P.; Artificial intelligence and machine learning algorithms",
+  "author": "Tyagi",
+  "year": 2022,
+  "status": "found",
+  "notes": [],
+  "match": "Tyagi, Chahal (2022) Artificial Intelligence and Machine Learning Algorithms [Crossref]"
+ },
+ {
+  "from": "10.2174/9789815305128124010013",
+  "text": "Shen W.; Zhou M.; Yang F.; Yang C.; Tian J.; Multi-scale convolutional neural networks for lung nodule classification. Proceedings 24 ,588-99",
+  "title": "Shen W.; Zhou M.; Yang F.; Yang C.; Tian J.; Multi-scale convolutional neural networks for lung nodule classification",
+  "author": "Shen",
+  "year": null,
+  "status": "found",
+  "notes": [],
+  "match": "Shen, Zhou (2015) Multi-scale Convolutional Neural Networks for Lung Nodule Classification [Crossref]"
+ },
+ {
+  "from": "10.47604/jpid.2079",
+  "text": "Bhuiyan, A. B., Sharif, A. I. M., & Hossain, G. M. (2018). Impact of Microfinance on Women Empowerment and Poverty Alleviation: Evidence from Grameen America in the United States. Journal of International Women's Studies, 19(4), 41-55.",
+  "title": "Impact of Microfinance on Women Empowerment and Poverty Alleviation: Evidence from Grameen America in the United States",
+  "author": "Bhuiyan",
+  "year": 2018,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.47604/jpid.2079",
+  "text": "Karlan, D., & Zinman, J. (2016). Long-Run Price Elasticities of Demand for Credit: Evidence from a Countrywide Field Experiment in Mexico. *The Quarterly Journal of Economics, 131*(2), 771-805.",
+  "title": "Long-Run Price Elasticities of Demand for Credit: Evidence from a Countrywide Field Experiment in Mexico. *The Quarterly Journal of Economics, 131*(2), 771-805",
+  "author": "Karlan",
+  "year": 2016,
+  "status": "different",
+  "notes": [
+   "The year doesn’t fit: 2013, not 2016."
+  ],
+  "match": "Karlan, Zinman (2013) Long-Run Price Elasticities of Demand for Credit: Evidence from a Countrywide Field Experiment in Mexico [Crossref]"
+ },
+ {
+  "from": "10.4018/978-1-6684-7552-2.ch034",
+  "text": "Anand, S., & Sen, A. (1997). Concepts or Human Development and Poverty! A Multidimensional Perspective. United Nations Development Programme, Poverty and human development: Human development papers, 1-20.",
+  "title": "Concepts or Human Development and Poverty!",
+  "author": "Anand",
+  "year": 1997,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.4018/978-1-6684-7552-2.ch034",
+  "text": "Planning Commission. (2014). Data-book Compiled for Use of Planning Commission. New Delhi: Planning Commission, Government of India.",
+  "title": "Data-book Compiled for Use of Planning Commission",
+  "author": "Planning",
+  "year": 2014,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library. It looks like a report, thesis, law or the like, which they often don’t have. Your library can help."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.4018/978-1-6684-7552-2.ch037",
+  "text": "Bhuyan, S. (2008). Micro finance and Self Help Groups; A case study of Assam (Unpublished M.Phil dissertation). NEHU.",
+  "title": "Micro finance and Self Help Groups; A case study of Assam (Unpublished M.Phil dissertation)",
+  "author": "Bhuyan",
+  "year": 2008,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library. It looks like a report, thesis, law or the like, which they often don’t have. Your library can help."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.4018/978-1-6684-7552-2.ch037",
+  "text": "Govt of Assam. (2012). Statistical Handbook. Deputy Director of Economics and Statistics, Dhubri.",
+  "title": "Statistical Handbook",
+  "author": "Govt",
+  "year": 2012,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library. It looks like a report, thesis, law or the like, which they often don’t have. Your library can help."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.1002/pop4.337",
+  "text": "Department Of Census and Statistics. (2017). Poverty indicators household income and expenditure survey—2016.http://www.statistics.gov.lk/Poverty/staticalinformation",
+  "title": "Poverty indicators household income and expenditure survey—2016",
+  "author": "Department",
+  "year": 2017,
+  "status": "web",
+  "notes": [
+   "A web page. Open the link and see for yourself."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.1002/pop4.337",
+  "text": "Feldhoff C. H. Liu Y. &Feldhoff P. R.(2019). Does Microfinance Have an Impact on Borrower's Consumption Patterns and Women's Empowerment? (No. 67). Weidener Diskussionspapiere.",
+  "title": "Does Microfinance Have an Impact on Borrower's Consumption Patterns and Women's Empowerment? (No",
+  "author": "Feldhoff",
+  "year": 2019,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.1007/978-3-319-69625-6_125-1",
+  "text": "Ali I, Hatta ZA (2010) Microfinance and poverty alleviation in Bangladesh: perspective from social work. Hong Kong J Soc Work 44(02):121–134",
+  "title": "Microfinance and poverty alleviation in Bangladesh: perspective from social work",
+  "author": "Ali",
+  "year": 2010,
+  "status": "found",
+  "notes": [],
+  "match": "ALI, HATTA (2010/2012) MICROFINANCE AND POVERTY ALLEVIATION IN BANGLADESH: PERSPECTIVE FROM SOCIAL WORK [Crossref]"
+ },
+ {
+  "from": "10.1007/978-3-319-69625-6_125-1",
+  "text": "Matin I, Hulme D, Rutherford S (2002) Finance for the poor: from microcredit to microfinancial services. J Int Dev 14(2):273–294",
+  "title": "Finance for the poor: from microcredit to microfinancial services",
+  "author": "Matin",
+  "year": 2002,
+  "status": "found",
+  "notes": [],
+  "match": "Matin, Hulme (2002) Finance for the poor: from microcredit to microfinancial services [Crossref]"
+ },
+ {
+  "from": "10.1186/s12912-026-04792-9",
+  "text": "Khan HTA, Addo KM, Findlay H. Public health challenges and responses to the growing ageing populations. Public Health Challenges. 2024;3(3):e213. https://doi.org/10.1002/puh2.213.",
+  "title": "Public health challenges and responses to the growing ageing populations",
+  "author": "Khan",
+  "year": 2024,
+  "status": "found",
+  "notes": [],
+  "match": "Khan, Addo (2024) Public Health Challenges and Responses to the Growing Ageing Populations [Crossref]"
+ },
+ {
+  "from": "10.1186/s12912-026-04792-9",
+  "text": "Aldemir Atmaca K, Hançer Tok H, Yildiz E. Turkish adaptation of the student survey on writing nursing care plans: a validity and reliability study. BMC Nurs. 2025;24(1):1353. https://doi.org/10.1186/s12912-025-04037-1.",
+  "title": "Hançer Tok H, Yildiz E. Turkish adaptation of the student survey on writing nursing care plans: a validity and reliability study",
+  "author": "Aldemir",
+  "year": 2025,
+  "status": "found",
+  "notes": [],
+  "match": "Aldemir Atmaca, Hançer Tok (2025) Turkish adaptation of the student survey on writing nursing care plans: a validity and reliability study [Crossref]"
+ },
+ {
+  "from": "10.1177/23779608211020919",
+  "text": "Chulov M. (2019, October 20). Lebanon’s mass revolt against corruption and poverty continues. The Guardian. https://www.theguardian.com/world/2019/oct/20/lebanons-mass-revolt-against-corruption-and-poverty-continues",
+  "title": "Lebanon’s mass revolt against corruption and poverty continues",
+  "author": "Chulov",
+  "year": 2019,
+  "status": "web",
+  "notes": [
+   "A web page. Open the link and see for yourself."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.1177/23779608211020919",
+  "text": "Shalal A. (2020, October 14). IMF ready to help Lebanon but needs partner in government – Geogieva. Reuters. https://www.reuters.com/article/imf-world-bank-lebanon-int-idUSKBN26Z2PE",
+  "title": "IMF ready to help Lebanon but needs partner in government – Geogieva",
+  "author": "Shalal",
+  "year": 2020,
+  "status": "web",
+  "notes": [
+   "A web page. Open the link and see for yourself."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.1016/j.outlook.2024.102188",
+  "text": "Center for Medicare Services. (1997). Balanced Budget Act of 1997.",
+  "title": "Balanced Budget Act of 1997",
+  "author": "Center",
+  "year": 1997,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library. It looks like a report, thesis, law or the like, which they often don’t have. Your library can help."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.1016/j.outlook.2024.102188",
+  "text": "Centers for Disease Control and Prevention. (2021). The social-ecological model: A framework for prevention. https://www.cdc.gov/violenceprevention/about/social-ecologicalmodel.html.",
+  "title": "The social-ecological model: A framework for prevention",
+  "author": "Centers",
+  "year": 2021,
+  "status": "web",
+  "notes": [
+   "A web page. Open the link and see for yourself."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.1016/j.ijans.2026.101053",
+  "text": "Kokonya, D. A., Mburu, J. M., Kathuku, D. M., Ndetei, D., Adam, A. H., Nshimirimana, D. A., Biraboneye, P. S., & Kpoto, L. M. (2014). Burnout Syndrome among Medical Workers at Kenyatta National Hospital (KNH), Nairobi, Kenya. https://doi.org/10.4172/1994-8220.1000142.",
+  "title": "Burnout Syndrome among Medical Workers at Kenyatta National Hospital (KNH), Nairobi, Kenya",
+  "author": "Kokonya",
+  "year": 2014,
+  "status": "found",
+  "notes": [],
+  "match": "A Kokonya (2014) Burnout Syndrome among Medical Workers at Kenyatta National Hospital (KNH), Nairobi, Kenya [Crossref]"
+ },
+ {
+  "from": "10.1016/j.ijans.2026.101053",
+  "text": "UNHCR. (2025). Mental Health and Psychosocial Support. https://emergency.unhcr.org/emergency-assistance/health-and-nutrition/mental-health-and-psychosocial-support-mhpss.",
+  "title": "Mental Health and Psychosocial Support",
+  "author": "UNHCR",
+  "year": 2025,
+  "status": "web",
+  "notes": [
+   "A web page. Open the link and see for yourself."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.21070/acopen.6.2022.2416",
+  "text": "D. R. Hidayat, A. Rohaya, F. Nadine, H. Ramadhan, “Kemandirian Belajar Peserta Didik Dalam Pembelajaran Daring Pada Masa Pandemi Covid-19,” Pers. Ilmu Pendidikan. vol.34, pp. 147-154, Oct. 2020.",
+  "title": "Kemandirian Belajar Peserta Didik Dalam Pembelajaran Daring Pada Masa Pandemi Covid-19",
+  "author": "Hidayat",
+  "year": 2020,
+  "status": "found",
+  "notes": [],
+  "match": "Hidayat, Rohaya (2020) KEMANDIRIAN BELAJAR PESERTA DIDIK DALAM PEMBELAJARAN DARING PADA MASA PANDEMI COVID -19 [Crossref]"
+ },
+ {
+  "from": "10.21070/acopen.6.2022.2416",
+  "text": "N. T. Hariyanti, A. Wirapraja, “Pengaruh Influencer Marketing Sebagai Strategi Pemasaran Digital Era Modern (Sebuah Studi Literatur),” J. Eksekutif.vol.15, pp 133-146. June.2018.",
+  "title": "Pengaruh Influencer Marketing Sebagai Strategi Pemasaran Digital Era Modern (Sebuah Studi Literatur)",
+  "author": "Hariyanti",
+  "year": 2018,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.21070/acopen.3.2020.497",
+  "text": "Artha L & Nurdhatul J, “Deskripsi Sikap Peserta Didik Terhadap Fisika”, SPEKTRA (Jurnal Kajian Pendidikan Sains), (2019), 161.",
+  "title": "Deskripsi Sikap Peserta Didik Terhadap Fisika",
+  "author": "Artha",
+  "year": 2019,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.21070/acopen.3.2020.497",
+  "text": "Sari & Dewi, U. P, “Analisis Sikap Terhadap Penyelidikan IPA, Kesenangan Dalam IPA dan Ketertarikan Berkarir di Bidang IPA di SMPN 3 Batang Hari, Jurnal Dimensi Pendidikan dan Pembelajaran, (2020), 75.",
+  "title": "75",
+  "author": "Sari",
+  "year": 2020,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.35457/vn1xyc82",
+  "text": "A. Saleem, H. Kausar, and F. Deeba, “Social Constructivism: A New Paradigm in Teaching and Learning Environment,” Perennial Journal Of History, vol. 2, no. 2, pp. 403–421, Dec. 2021, doi: 10.52700/pjh.v2i2.86.",
+  "title": "Social Constructivism: A New Paradigm in Teaching and Learning Environment",
+  "author": "Saleem",
+  "year": 2021,
+  "status": "found",
+  "notes": [],
+  "match": "Amna Saleem, Huma Kausar (2021) Social Constructivism: A New Paradigm in Teaching and Learning Environment [Crossref]"
+ },
+ {
+  "from": "10.35457/vn1xyc82",
+  "text": "M. Stanley, “Qualitative Descriptive: A Very Good Place to Start,” in Qualitative Research Methodologies for Occupational Science and Occupational Therapy, 2nd ed., Routledge, 2023.",
+  "title": "Qualitative Descriptive: A Very Good Place to Start",
+  "author": "Stanley",
+  "year": 2023,
+  "status": "found",
+  "notes": [],
+  "match": "Nayar, Stanley (2023) Qualitative Research Methodologies for Occupational Science and Occupational Therapy [Crossref]"
+ },
+ {
+  "from": "10.18502/kss.v9i22.16741",
+  "text": "Abbas B, Halimah A, Nursalam N, Mattoliang LA. Pengembangan Media Pembelajaran Interaktif Berbasis Multimedia. Al Asma J. Islam. Educ. 2020;2(1):97.https://doi.org/10.24252/asma.v2i1.13380.",
+  "title": "Pengembangan Media Pembelajaran Interaktif Berbasis Multimedia",
+  "author": "Abbas",
+  "year": 2020,
+  "status": "found",
+  "notes": [],
+  "match": "Abbas, Halimah (2020) PENGEMBANGAN MEDIA PEMBELAJARAN INTERAKTIF BERBASIS MULTIMEDIA [Crossref]"
+ },
+ {
+  "from": "10.18502/kss.v9i22.16741",
+  "text": "Nuriansyah F. Efektifitas Penggunaan Media Online Dalam Meningkatkan Hasil Belajar Pada Mahasiswa Pendidikan Ekonomi Saat Awal Pandemi Covid-19. J. Pendididikan Ekon. Indones. 2020;1(2):61–5.",
+  "title": "Efektifitas Penggunaan Media Online Dalam Meningkatkan Hasil Belajar Pada Mahasiswa Pendidikan Ekonomi Saat Awal Pandemi Covid-19",
+  "author": "Nuriansyah",
+  "year": 2020,
+  "status": "found",
+  "notes": [],
+  "match": "Nuriansyah (2020) EFEKTIFITAS PENGGUNAAN MEDIA ONLINE DALAM MENINGKATKAN HASIL BELAJAR PADA MAHASISWA PENDIDIKAN EKONOMI SAAT AWAL PANDEMI COVID-19 [Crossref]"
+ },
+ {
+  "from": "10.4018/978-1-6684-4210-4.ch013",
+  "text": "BirginO.BakiA. (2007). The Use of Portfolio to Assess Student ’ s Performance.Journal of Turkish Science Education, 4(2), 75–90. http://www.tused.org/internet/tufed/arsiv/v4/i2/metin/tusedv4i2s6.pdf",
+  "title": "The Use of Portfolio to Assess Student ’ s Performance.Journal of Turkish Science Education, 4(2), 75–90",
+  "author": "BirginO",
+  "year": 2007,
+  "status": "missing",
+  "notes": [
+   "Not in OpenAlex, Crossref or Open Library."
+  ],
+  "match": null
+ },
+ {
+  "from": "10.4018/978-1-6684-4210-4.ch013",
+  "text": "Kennedy, D., Hyland, A., & Ryan, N. (2007). Writing and using learning outcomes. A Practical Guide. http://lo-hei.net/wp-content/uploads/2013/10/A-Learning-Outcomes-Book-D-Kennedy.pdf",
+  "title": "Writing and using learning outcomes",
+  "author": "Kennedy",
+  "year": 2007,
+  "status": "found",
+  "notes": [],
+  "match": "Kennedy (2007) Writing and using learning outcomes [Open Library]"
+ }
+]
