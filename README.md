@@ -45,7 +45,7 @@ The first version let 3 of the 30 through. I repaired that and ran the same list
 
 The page reads it in your browser and never uploads it. To look for a reference, it sends the text of that reference, and nothing else from your work, to these open databases: [OpenAlex](https://openalex.org), [Crossref](https://www.crossref.org), [Open Library](https://openlibrary.org), [DataCite](https://datacite.org) and [doi.org](https://www.doi.org). The page has no tracking, and its [security policy](index.html) lets it talk to nobody else.
 
-A reference that is easy to find takes a second or two, the others five to ten. OpenAlex answers about 100 searches a day for each network. After that the page goes on with the others, finds a bit less, and says so.
+A reference that is easy to find takes a second or two, the others often ten or more, because Crossref is slow. Allow a few minutes for a long list. OpenAlex answers about 100 searches a day for each network. After that the page goes on with the others, finds a bit less, and says so.
 
 ## What it can't do
 
