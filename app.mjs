@@ -1,5 +1,6 @@
 import { docxText } from './lib/docx.mjs'
 import { check } from './lib/lookup.mjs'
+import { pdfText } from './lib/pdf.mjs'
 import { compare, read } from './lib/references.mjs'
 
 const $ = (id) => document.getElementById(id)
@@ -93,9 +94,8 @@ async function open(file) {
   $('message').textContent = ''
   try {
     if (file.size > 60_000_000) throw new Error('This file is too large.')
-    if (/\.pdf$/i.test(file.name)) throw new Error('PDF files don’t keep their lines well. Use your Word file, or copy the list of references from the PDF and paste it.')
     if (/\.doc$/i.test(file.name)) throw new Error('This is an old Word file. In Word, use “Save as” and choose .docx.')
-    await start(/\.txt$/i.test(file.name) ? await file.text() : await docxText(await file.arrayBuffer()))
+    await start(/\.txt$/i.test(file.name) ? await file.text() : /\.pdf$/i.test(file.name) ? await pdfText(await file.arrayBuffer()) : await docxText(await file.arrayBuffer()))
   } catch (error) {
     run++
     $('results').hidden = true
@@ -111,7 +111,7 @@ for (const name of ['dragover', 'drop', 'dragleave']) {
     if (name === 'drop' && event.dataTransfer.files[0]) open(event.dataTransfer.files[0])
   })
 }
-$('form').onsubmit = (event) => { event.preventDefault(); if ($('list').value.trim()) start($('list').value); else $('message').textContent = 'Choose a Word file, or paste your list first.' }
+$('form').onsubmit = (event) => { event.preventDefault(); if ($('list').value.trim()) start($('list').value); else $('message').textContent = 'Choose a file, or paste your list first.' }
 $('example').onclick = () => { $('list').value = EXAMPLE; start(EXAMPLE) }
 $('stop').onclick = () => { run++; $('stop').disabled = true; for (const row of $('refs').children) if (/Waiting|Looking/.test(row.firstChild.textContent)) row.firstChild.textContent = 'Stopped' }
 $('copy').onclick = async () => {

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fake reference checker: are the references in your assignment real?</title>
-<meta name="description" content="Free check for fake, wrong and retracted references in an assignment, thesis or paper. Word file or pasted list. No account, no limit, your file stays on your computer.">
+<meta name="description" content="Free check for fake, wrong and retracted references in an assignment, thesis or paper. Word file, PDF or pasted list. No account, no limit, your file stays on your computer.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; connect-src https://api.crossref.org https://api.openalex.org https://openlibrary.org https://api.datacite.org https://doi.org">
 <meta name="referrer" content="no-referrer">
 <link rel="canonical" href="https://anasbalochh.github.io/fake-reference-checker/">
@@ -19,12 +19,12 @@
   <div class="wide top">
     <div>
       <h1>Are your references real?</h1>
-      <p class="lead">AI tools invent papers that sound right. Drop your Word file here and see which references exist, which have wrong details, and which nobody can find.</p>
+      <p class="lead">AI tools invent papers that sound right. Drop your Word or PDF file here and see which references exist, which have wrong details, and which nobody can find.</p>
       <p class="facts">Free. No account. Your file stays on your computer.</p>
     </div>
     <form id="form">
-      <label id="drop" for="file"><strong>Choose a Word file</strong><span>or drop it here (.docx or .txt)</span></label>
-      <input id="file" type="file" accept=".docx,.txt">
+      <label id="drop" for="file"><strong>Choose a Word or PDF file</strong><span>or drop it here (.docx, .pdf or .txt)</span></label>
+      <input id="file" type="file" accept=".docx,.pdf,.txt">
       <label for="list">Or paste your list of references</label>
       <textarea id="list" rows="5" spellcheck="false" placeholder="Khan, A. (2021). Title of the paper. Journal, 12(3), 45–60."></textarea>
       <div class="row"><button id="go">Check references</button><button id="example" type="button" class="quiet">Try an example</button></div>
